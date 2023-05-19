@@ -1,0 +1,23 @@
+seed: 42
+device: cpu
+env:
+  max_steps: 80
+agent:
+  learning_rate: 0.0003
+  hidden_sizes: [128, 128]
+  max_grad_norm: 0.5
+  clip_coef: 0.2
+  value_coef: 0.5
+  entropy_coef: 0.01
+training:
+  total_steps: 3000
+  gamma: 0.99
+  gae_lambda: 0.95
+  rollout_steps: 512
+  update_epochs: 4
+  minibatch_size: 128
+logging:
+  csv_path: runs/train.csv
+checkpoint: checkpoints/latest.pt
+evaluation:
+  episodes: 5
