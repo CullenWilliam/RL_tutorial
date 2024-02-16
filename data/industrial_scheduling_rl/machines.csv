@@ -1,0 +1,9 @@
+machine_id,cell,speed_factor,maintenance_due_hours
+machine_0,A,1.078,121
+machine_1,A,1.003,87
+machine_2,C,0.945,162
+machine_3,C,1.191,60
+machine_4,A,0.961,45
+machine_5,C,0.937,105
+machine_6,C,0.869,41
+machine_7,B,1.145,39

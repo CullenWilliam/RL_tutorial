@@ -1,0 +1,50 @@
+{
+  "generated_by": "localise_workspace_to_english.py",
+  "locale_style": "Belgian/EU technical English",
+  "seed": 20260620,
+  "projects": [
+    {
+      "slug": "robotics_manipulation",
+      "name": "Robotics Manipulation",
+      "algorithm": "PPO",
+      "doc": "doc/robotics_manipulation.md",
+      "data_dir": "data/robotics_manipulation/"
+    },
+    {
+      "slug": "autonomous_driving_decision",
+      "name": "Autonomous Driving Decision",
+      "algorithm": "PPO",
+      "doc": "doc/autonomous_driving_decision.md",
+      "data_dir": "data/autonomous_driving_decision/"
+    },
+    {
+      "slug": "recommender_rl",
+      "name": "Recommender Systems RL",
+      "algorithm": "DQN",
+      "doc": "doc/recommender_rl.md",
+      "data_dir": "data/recommender_rl/"
+    },
+    {
+      "slug": "financial_trading_rl",
+      "name": "Financial Trading RL",
+      "algorithm": "PPO",
+      "doc": "doc/financial_trading_rl.md",
+      "data_dir": "data/financial_trading_rl/"
+    },
+    {
+      "slug": "industrial_scheduling_rl",
+      "name": "Industrial Scheduling RL",
+      "algorithm": "DQN",
+      "doc": "doc/industrial_scheduling_rl.md",
+      "data_dir": "data/industrial_scheduling_rl/"
+    },
+    {
+      "slug": "rlhf_alignment_toy",
+      "name": "LLM Alignment / RLHF",
+      "algorithm": "PPO",
+      "doc": "doc/rlhf_alignment_toy.md",
+      "data_dir": "data/rlhf_alignment_toy/"
+    }
+  ],
+  "note": "Synthetic data for development, smoke tests, offline pipeline prototyping and documentation examples. It is not production ground truth."
+}
