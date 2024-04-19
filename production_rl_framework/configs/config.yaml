@@ -1,0 +1,11 @@
+defaults:
+  - algorithm: ppo
+  - environment: cartpole
+  - trainer: default
+  - logging: default
+  - _self_
+
+seed: 42
+device: auto
+experiment_name: production_rl
+output_dir: outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}

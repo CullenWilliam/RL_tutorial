@@ -1,0 +1,13 @@
+name: td3
+gamma: 0.99
+tau: 0.005
+learning_rate: 3e-4
+batch_size: 256
+buffer_size: 1000000
+policy_delay: 2
+target_policy_noise: 0.2
+target_noise_clip: 0.5
+exploration_noise: 0.1
+max_grad_norm: 10.0
+network:
+  hidden_sizes: [256, 256]

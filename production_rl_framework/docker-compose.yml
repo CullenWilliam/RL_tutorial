@@ -1,0 +1,20 @@
+services:
+  trainer:
+    build: .
+    shm_size: "8gb"
+    volumes:
+      - .:/workspace
+      - ./outputs:/workspace/outputs
+    environment:
+      WANDB_MODE: offline
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+    command: python3.12 scripts/train.py algorithm=ppo environment=cartpole trainer.total_timesteps=100000
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.14.1
+    ports:
+      - "5000:5000"
+    command: mlflow server --host 0.0.0.0 --backend-store-uri sqlite:///mlflow.db --default-artifact-root /mlruns

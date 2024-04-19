@@ -1,0 +1,10 @@
+tensorboard: true
+wandb:
+  enabled: false
+  project: production-rl
+  entity: null
+mlflow:
+  enabled: false
+  tracking_uri: null
+  experiment: production-rl
+log_interval: 1000

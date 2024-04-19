@@ -1,0 +1,6 @@
+id: CartPole-v1
+backend: gymnasium
+vectorized: false
+num_envs: 1
+max_episode_steps: null
+record_video: false
